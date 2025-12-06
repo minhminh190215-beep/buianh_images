@@ -1,0 +1,11 @@
+{
+  "name": "flow-gen-v16",
+  "version": "1.0.0",
+  "description": "Flow Generator V16 with Key Auth & Session Limit",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vercel/kv": "^2.0.0"
+  }
+}
